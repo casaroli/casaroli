@@ -35,7 +35,7 @@ I’m also a sound synthesis and modular synthesizer enthusiast.
 - [rv32i-babbage](https://github.com/casaroli/rv32i-babbage) — An experiment in running the RV32I instruction set on Babbage’s Analytical Engine.
 - [printf-report](https://github.com/casaroli/printf-report) — a hacker's delight
 - [osc52pty](https://github.com/casaroli/osc52pty) — Copy to the macOS clipboard via OSC 52 from ssh/tmux in Terminal.app — zsh and C, no Go.
-- [claudio-rasta](https://github.com/casaroli/claudio-rasta) — A Rastafari skin for Claude Code.
+- [claudio-rasta](https://github.com/casaroli/claudio-rasta) — Wan irie Rastafari skin fi Claude Code, seen.
 
 ## Other work
 
