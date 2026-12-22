@@ -36,6 +36,7 @@ I’m also a sound synthesis and modular synthesizer enthusiast.
 - [printf-report](https://github.com/casaroli/printf-report) — a hacker's delight
 - [osc52pty](https://github.com/casaroli/osc52pty) — Copy to the macOS clipboard via OSC 52 from ssh/tmux in Terminal.app — zsh and C, no Go.
 - [claudio-rasta](https://github.com/casaroli/claudio-rasta) — Wan irie Rastafari skin fi Claude Code, seen.
+- [esp32-s3-hdmi-tempest](https://github.com/casaroli/esp32-s3-hdmi-tempest) — Reconstruct an HDMI monitor’s screen from its cable’s radio leakage using only an ESP32-S3 — a TEMPEST / Van Eck side channel, for authorized security research and education.
 
 ## Other work
 
