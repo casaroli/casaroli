@@ -39,5 +39,6 @@ I’m also a sound synthesis and modular synthesizer enthusiast.
 
 ## Other work
 
+- [Apache NuttX International Workshop 2026](https://youtu.be/TgGRVbV59IU) — Talk introducing Nuttian, a Debian-like distribution with a NuttX kernel, with Alan Assis.
 - [Apache NuttX International Workshop 2024](https://events.nuttx.apache.org/index.php/call-for-participation-2023/) — Talk on device emulation in NuttX with QEMU and Renode.
 - [Valley of the Boom ASCII](https://www.behance.net/gallery/76303877/Valley-of-the-Boom-ASCII) — Software development for Llama Studio’s work on the National Geographic series. [Studio credits](https://llama.la/work/natgeo-valley-of-the-boom/)
