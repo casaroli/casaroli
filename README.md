@@ -24,15 +24,18 @@ I’m also a sound synthesis and modular synthesizer enthusiast.
 
 - [picoDSP-BLE](https://github.com/casaroli/picoDSP-BLE) — A version of Na1w’s picoDSP with Bluetooth MIDI support.
 - [PicoCalc keyboard firmware](https://github.com/casaroli/picocalc-kbd-2) — Rust firmware for the ClockworkPi PicoCalc’s keyboard coprocessor, built with Embassy.
-- [claudio-design](https://github.com/casaroli/claudio-design)
+- [claudio-design](https://github.com/casaroli/claudio-design) — A design playground you drive by talking to Claude Code: describe what you want in plain English and watch it build, screenshot, and refine the UI live in your browser.
 - [VCV Synth Duster](https://github.com/casaroli/vcv-synth-duster) — A virtual duster for cleaning digital dust in VCV Rack 2.
 - [metamodule-tf-osc](https://github.com/casaroli/metamodule-tf-osc) — A synthesizer oscillator for MetaModule.
 - [Nuttian](https://nuttian.org) — A proof-of-concept Apache NuttX distribution that uses APT and dpkg to manage application packages.
-- [rp2350-synth-web](https://github.com/casaroli/rp2350-synth-web)
+- [rp2350-synth-web](https://github.com/casaroli/rp2350-synth-web) — A web UI for controlling the picoDSP-BLE over Bluetooth, which also runs standalone as a synth in the browser.
+- [WPU](https://github.com/casaroli/wpu) — A WebAssembly Processing Unit: Wasm running in hardware on an FPGA, with formally proven isolation between programs.
 - [Maritime Hacking Village SAO 2026 Radar](https://github.com/Maritime-Hacking-Village/SAO-2026-Radar)
 - [Felinaut](https://github.com/felinaut) — A macOS web browser written in Rust.
 - [rv32i-babbage](https://github.com/casaroli/rv32i-babbage) — An experiment in running the RV32I instruction set on Babbage’s Analytical Engine.
 - [printf-report](https://github.com/casaroli/printf-report) — a hacker's delight
+- [osc52pty](https://github.com/casaroli/osc52pty) — Copy to the macOS clipboard via OSC 52 from ssh/tmux in Terminal.app — zsh and C, no Go.
+- [claudio-rasta](https://github.com/casaroli/claudio-rasta) — A Rastafari skin for Claude Code.
 
 ## Other work
 
