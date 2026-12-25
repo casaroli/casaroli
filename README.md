@@ -15,7 +15,7 @@ I’m also a sound synthesis and modular synthesizer enthusiast.
 - [Maritime Hacking Village Badge 2025](https://github.com/Maritime-Hacking-Village/Badge-2025) — An open hardware badge built around the Raspberry Pi Pico 2, with Rust firmware.
 - [Edge Virtualization Platform](https://github.com/SonySemiconductorSolutions/edge-virtualization-platform) — Sony Semiconductor Solutions’ open-source edge virtualization platform.
 - [Linux on Raspberry Pi Pico 2](https://github.com/casaroli/pi-pico2-linux-xip) — A fork that runs RISC-V Linux on the Pico 2 using execute-in-place (XIP).
-- [Ocre Runtime](https://github.com/project-ocre/ocre-runtime) — A lightweight WebAssembly runtime for application containers on Zephyr and Linux.
+- [Ocre Runtime v0.7.0](https://github.com/project-ocre/ocre-runtime/tree/v0.7.0) — A lightweight WebAssembly runtime for application containers on Zephyr and Linux.
 - [repo-dispatch](https://github.com/casaroli/repo-dispatch) — Triggers GitHub Actions workflows across repositories and reports their status back to the originating commit.
 - [raspios-lite-docker-img](https://github.com/casaroli/raspios-lite-docker-img) — Builds Docker images from Raspberry Pi OS Lite.
 - [qnq](https://github.com/casaroli/qnq) — No longer maintained.
@@ -37,6 +37,7 @@ I’m also a sound synthesis and modular synthesizer enthusiast.
 - [osc52pty](https://github.com/casaroli/osc52pty) — Copy to the macOS clipboard via OSC 52 from ssh/tmux in Terminal.app — zsh and C, no Go.
 - [claudio-rasta](https://github.com/casaroli/claudio-rasta) — Wan irie Rastafari skin fi Claude Code, seen.
 - [esp32-s3-hdmi-tempest](https://github.com/casaroli/esp32-s3-hdmi-tempest) — Reconstruct an HDMI monitor’s screen from its cable’s radio leakage using only an ESP32-S3 — a TEMPEST / Van Eck side channel, for authorized security research and education.
+- [Ocre Runtime](https://github.com/project-ocre/ocre-runtime/tree/main) — A lightweight WebAssembly runtime for application containers on Zephyr and Linux.
 
 ## Other work
 
